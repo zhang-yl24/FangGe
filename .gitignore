@@ -1,0 +1,27 @@
+# User data, locally compiled binaries and generated models
+*.local.html
+*.dll
+*.exe
+*.so
+*.dylib
+*.rec
+*.zip
+*.ttf
+*.ttc
+*.otf
+*.log
+*.tmp
+*.bak
+*.bin
+*.jpg
+*.jpeg
+*.webp
+*.png
+__pycache__/
+node_modules/
+.venv/
+package-lock.json
+scope-mobile.json
+scope-[PSW]*_[012].gz
+scope-[PSW]*_[012].json
+FangGe.html
